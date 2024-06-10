@@ -50,3 +50,9 @@
         "ACVPATCHER": "~/distr/ACVPatcher-osx/acvpatcher"
     }
     ```
+### Windows
+
+Make sure you've put Python Scripts folder to Windows Path variable.
+```
+C:\Users\<user>\AppData\Local\Programs\Python\Python312\Scripts
+```
