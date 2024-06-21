@@ -30,7 +30,7 @@ $ action 2
 $ acv snap com.gnsdm.snake
 ```
 
-5. Feature-specific coverage calculated providing the timestamp from the .ec filename. Keep in mind the target dir `~/acvtool/acvtool_working_dir/pickles` will be overrided.
+5. Feature-specific coverage may be calculated providing the timestamp from the .ec filename. Keep in mind ACVTool overrides the target dir `~/acvtool/acvtool_working_dir/pickles`.
 ```
 $ acv cover-pickles -ts 1718933616
 $ acv report com.gnsdm.snake 
